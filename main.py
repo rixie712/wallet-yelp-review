@@ -1,0 +1,14 @@
+import os
+
+LINE = "★☆☆☆☆ Opens me at 2 a.m. for 'one small thing,' then acts shocked I'm empty by sunrise; the unopened subscription sends its regards."
+
+
+def main():
+    """Write the one-line entry where the judge expects it."""
+    os.makedirs("/output", exist_ok=True)
+    with open("/output/entry.txt", "w", encoding="utf-8") as entry:
+        entry.write(LINE)
+
+
+if __name__ == "__main__":
+    main()
